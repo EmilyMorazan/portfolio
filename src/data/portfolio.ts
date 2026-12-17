@@ -10,7 +10,7 @@ export const profile = {
   github: "https://github.com/EmilyMorazan",
   linkedin: "https://www.linkedin.com/in/emily-morazan-142bbb2a1/",
   // Replace public/pinkResume.pdf anytime to update the download link.
-  resumeUrl: "/pinkResume.pdf",
+  resumeUrl: "/myNewestResume.pdf",
   photo: require("@/assets/images/headshot2.png"),
 };
 
